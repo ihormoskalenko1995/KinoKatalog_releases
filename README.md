@@ -2,7 +2,7 @@
 
 **Каталог фільмів і серіалів із вбудованим плеєром для Windows.** Знайдіть, що подивитися, оберіть роздачу й дивіться одразу, не чекаючи повного завантаження. Окремий торрент-клієнт чи плеєр не потрібні.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/41b49047-963a-498a-975f-cba326350d30" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7bbbb118-1bc7-429f-9901-60dd68e7f21c" />
 
 ## Основні функції
 
